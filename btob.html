@@ -133,6 +133,9 @@
 
     .contact-box { max-width: 640px; margin: 0 auto; text-align: center; background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 52px 44px; }
     .contact-box p { font-size: 0.9rem; color: var(--ink2); line-height: 2; margin-bottom: 30px; }
+    .contact-box .contact-mail { margin-top: -14px; }
+    .contact-box .contact-mail a { color: var(--blue); font-weight: 700; }
+    .contact-btns { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; }
 
     footer { background: var(--bg2); border-top: 1px solid var(--line); padding: 64px 56px 0; }
     .foot-grid { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 44px; }
@@ -343,10 +346,14 @@
     <div class="contact-box reveal">
       <p>
         導入のご相談、資料のご請求、無料トライアルについてなど、<br>
-        X（Twitter）のDMからお気軽にお問い合わせください。<br>
+        メールまたはX（Twitter）のDMからお気軽にお問い合わせください。<br>
         貴社の状況に合わせて、担当よりご案内いたします。
       </p>
-      <a href="https://x.com/kokoro_talk_jp" target="_blank" rel="noopener" class="btn-blue">X（Twitter）のDMからお問い合わせ →</a>
+      <p class="contact-mail">メール：<a href="mailto:kokoro010361113@gmail.com">kokoro010361113@gmail.com</a></p>
+      <div class="contact-btns">
+        <a href="mailto:kokoro010361113@gmail.com" class="btn-blue">メールでお問い合わせ →</a>
+        <a href="https://x.com/kokoro_talk_jp" target="_blank" rel="noopener" class="btn-out">X（Twitter）のDMからお問い合わせ →</a>
+      </div>
     </div>
   </div>
 </section>

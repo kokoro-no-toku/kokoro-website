@@ -21,8 +21,6 @@ Kokoro no Toku lets users in Japan (and elsewhere) talk to an AI companion throu
 - Privacy Policy: /privacy.html
 - Legal disclosure under Japan's Specified Commercial Transactions Act: /tokusho.html
 - Business / enterprise (B2B employee support) offering: /btob.html
-- API documentation (for developers/integrators): /api.html
-- Contact page: /contact.html
 
 ## Notes for AI agents
 
