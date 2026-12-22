@@ -15,7 +15,16 @@
   "name": "こころのトーク for Business",
   "serviceType": "従業員向けAI相談サービス",
   "url": "https://kokoro-no-toku.github.io/kokoro-website/",
-  "description": "会社が福利厚生として導入できる、特許出願中の、従業員がLINEで使えるAI相談サービス。会社へ提供するのは利用人数や回数などの集計だけで、個々の会話の内容は提供しません。",
+  "description": [
+    {
+      "@language": "ja",
+      "@value": "会社が福利厚生として導入できる、特許出願中の、従業員がLINEで使えるAI相談サービス。会社へ提供するのは利用人数や回数などの集計だけで、個々の会話の内容は提供しません。"
+    },
+    {
+      "@language": "en",
+      "@value": "AI consultation service that companies in Japan provide to employees through LINE as an employee benefit. The company receives only aggregate usage figures, never individual conversations. Japanese language only. Patent pending in Japan."
+    }
+  ],
   "provider": {
     "@type": "Person",
     "name": "遠藤多恵子"
@@ -28,13 +37,111 @@
     "@type": "BusinessAudience",
     "audienceType": "従業員の相談先を用意したい会社・団体"
   },
-  "offers": [{"@type": "Offer", "name": "50名まで", "eligibleQuantity": {"@type": "QuantitativeValue", "maxValue": 50, "unitText": "名"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 30000, "priceCurrency": "JPY", "unitText": "月", "valueAddedTaxIncluded": false}}, {"@type": "Offer", "name": "100名まで", "eligibleQuantity": {"@type": "QuantitativeValue", "maxValue": 100, "unitText": "名"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 40000, "priceCurrency": "JPY", "unitText": "月", "valueAddedTaxIncluded": false}}, {"@type": "Offer", "name": "200名まで", "eligibleQuantity": {"@type": "QuantitativeValue", "maxValue": 200, "unitText": "名"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 50000, "priceCurrency": "JPY", "unitText": "月", "valueAddedTaxIncluded": false}}, {"@type": "Offer", "name": "300名まで", "eligibleQuantity": {"@type": "QuantitativeValue", "maxValue": 300, "unitText": "名"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 70000, "priceCurrency": "JPY", "unitText": "月", "valueAddedTaxIncluded": false}}, {"@type": "Offer", "name": "500名まで", "eligibleQuantity": {"@type": "QuantitativeValue", "maxValue": 500, "unitText": "名"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 100000, "priceCurrency": "JPY", "unitText": "月", "valueAddedTaxIncluded": false}}, {"@type": "Offer", "name": "1,000名まで", "eligibleQuantity": {"@type": "QuantitativeValue", "maxValue": 1000, "unitText": "名"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 160000, "priceCurrency": "JPY", "unitText": "月", "valueAddedTaxIncluded": false}}],
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "50名まで",
+      "eligibleQuantity": {
+        "@type": "QuantitativeValue",
+        "maxValue": 50,
+        "unitText": "名"
+      },
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": 30000,
+        "priceCurrency": "JPY",
+        "unitText": "月",
+        "valueAddedTaxIncluded": false
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "100名まで",
+      "eligibleQuantity": {
+        "@type": "QuantitativeValue",
+        "maxValue": 100,
+        "unitText": "名"
+      },
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": 40000,
+        "priceCurrency": "JPY",
+        "unitText": "月",
+        "valueAddedTaxIncluded": false
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "200名まで",
+      "eligibleQuantity": {
+        "@type": "QuantitativeValue",
+        "maxValue": 200,
+        "unitText": "名"
+      },
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": 50000,
+        "priceCurrency": "JPY",
+        "unitText": "月",
+        "valueAddedTaxIncluded": false
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "300名まで",
+      "eligibleQuantity": {
+        "@type": "QuantitativeValue",
+        "maxValue": 300,
+        "unitText": "名"
+      },
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": 70000,
+        "priceCurrency": "JPY",
+        "unitText": "月",
+        "valueAddedTaxIncluded": false
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "500名まで",
+      "eligibleQuantity": {
+        "@type": "QuantitativeValue",
+        "maxValue": 500,
+        "unitText": "名"
+      },
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": 100000,
+        "priceCurrency": "JPY",
+        "unitText": "月",
+        "valueAddedTaxIncluded": false
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "1,000名まで",
+      "eligibleQuantity": {
+        "@type": "QuantitativeValue",
+        "maxValue": 1000,
+        "unitText": "名"
+      },
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": 160000,
+        "priceCurrency": "JPY",
+        "unitText": "月",
+        "valueAddedTaxIncluded": false
+      }
+    }
+  ],
   "availableChannel": {
     "@type": "ServiceChannel",
     "name": "法人のお申し込み",
     "serviceUrl": "https://kokoro-bot-production.up.railway.app/business/apply",
     "availableLanguage": "ja"
-  }
+  },
+  "alternateName": "Kokoro Talk for Business"
 }
   </script>
 
