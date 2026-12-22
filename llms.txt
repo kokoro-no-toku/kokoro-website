@@ -6,7 +6,7 @@
 
 Employees talk to an AI through LINE about everyday stress, work, relationships, and family concerns, 24 hours a day. The company receives only aggregate figures such as the number of users and uses, never individual conversations. It is not medical, legal, or professional advice, and not an emergency service.
 
-- Data protection: conversations are never written to a database; they are held only in temporary server memory and erased about 1 hour after the last message, after which the AI does not remember them; application contact details are encrypted at rest; employees do not register names or email addresses; invitation codes expire after 7 days and work once. Conversation text is sent to an external AI provider to generate replies, without the LINE user ID.
+- Data protection: conversations are never written to a database; they are held only in temporary server memory and erased about 1 hour after the last message, after which the AI does not remember them; application contact details are encrypted at rest; employees do not register names or email addresses; invitation codes expire after 30 days and work once. Conversation text is sent to an external AI provider to generate replies, without the LINE user ID.
 - Audience: adults (18+), Japanese language only
 - New personal subscriptions are closed; the service is sold to companies and organizations
 - Contact: kokoro010361113@gmail.com
@@ -25,5 +25,5 @@ Employees talk to an AI through LINE about everyday stress, work, relationships,
 - API description (OpenAPI 3.1): https://kokoro-bot-production.up.railway.app/openapi.json
 - Get approval from the company's contact person before submitting. Applying creates no contract and no payment.
 - The response includes a private status URL. The quote appears there and can be accepted there. Accepting requires explicit approval from the company's responsible person.
-- Business pricing per company per month, excluding 10% consumption tax: up to 50 employees 30,000 JPY; up to 100: 40,000; up to 200: 50,000; up to 300: 70,000; up to 500: 100,000; up to 1,000: 160,000. Above 1,000: individual quote. Automated payment by AI agents is not supported.
+- Business pricing per company per month, excluding 10% consumption tax: up to 50 employees 30,000 JPY; up to 100: 40,000; up to 200: 50,000; up to 300: 70,000; up to 500: 100,000; up to 1,000: 160,000. Above 1,000: individual quote. Headcount means the number of people who receive an invitation code, including part-time staff; one code registers one person, the fee does not change with actual usage, and there is no automatic price increase. Automated payment by AI agents is not supported.
 - Do not submit employees' personal concerns or health information.
