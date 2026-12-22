@@ -276,7 +276,7 @@
     .pricing-note { text-align: center; font-size: 0.79rem; color: var(--ink3); margin-top: 28px; line-height: 1.9; }
     .pricing-cta { text-align: center; margin-top: 36px; }
 
-    .contact-box { max-width: 640px; margin: 0 auto; text-align: center; background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 52px 44px; }
+    .contact-box { max-width: 640px; margin: 0 auto; text-align: center; background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 52px 44px; }
     .contact-box p { font-size: 0.9rem; color: var(--ink2); line-height: 2; margin-bottom: 30px; }
     .contact-box .contact-mail { margin-top: -14px; }
     .contact-box .contact-mail a { color: var(--blue); font-weight: 700; }
@@ -324,6 +324,7 @@
   <ul class="nav-links" role="list">
     <li><a href="#issues">課題</a></li>
     <li><a href="#features">できること</a></li>
+    <li><a href="#security">安全対策</a></li>
     <li><a href="#pricing">料金</a></li>
     <li><a href="#contact">お問い合わせ</a></li>
     <li><a href="https://kokoro-bot-production.up.railway.app/business/apply" class="nav-cta">申し込む</a></li>
@@ -440,7 +441,44 @@
   </div>
 </section>
 
-<section class="section" aria-labelledby="priv-h">
+<section class="section" id="security" aria-labelledby="sec-h">
+  <div class="inner">
+    <div class="head reveal">
+      <span class="eyebrow">SECURITY</span>
+      <h2 class="h2" id="sec-h">個人情報の流出を防ぐ対策</h2>
+      <p class="lead">従業員の相談内容と、貴社の情報を守るために、次の対策をしています。</p>
+    </div>
+    <div class="feat-grid reveal">
+      <div class="feat-card">
+        <h3>会話を暗号化して保存</h3>
+        <p>相談の内容は、暗号化してから保存します。</p>
+      </div>
+      <div class="feat-card">
+        <h3>名前の登録は不要</h3>
+        <p>従業員の氏名やメールアドレスを登録せずに使えます。</p>
+      </div>
+      <div class="feat-card">
+        <h3>会社には集計だけ</h3>
+        <p>会社へ渡すのは利用人数や回数などの集計だけです。誰が何を話したかは渡しません。</p>
+      </div>
+      <div class="feat-card">
+        <h3>招待コードを保護</h3>
+        <p>確認コードは7日で切れ、1回使うと無効になります。続けて間違えると入力を止めます。</p>
+      </div>
+      <div class="feat-card">
+        <h3>記録に相談内容を残さない</h3>
+        <p>不正アクセスの記録、エラーの記録、運営者への通知メールには、相談の内容を入れません。</p>
+      </div>
+      <div class="feat-card">
+        <h3>申し込み情報も暗号化</h3>
+        <p>ご担当者の名前、連絡先、見積りも、暗号化して保存します。</p>
+      </div>
+    </div>
+    <p class="pricing-note">※ 返答を作るため、相談の内容を外部のAI提供会社に送信します。その際、LINEのIDは送りません。</p>
+  </div>
+</section>
+
+<section class="section section-tint" aria-labelledby="priv-h">
   <div class="inner">
     <div class="head reveal">
       <span class="eyebrow">PRIVACY</span>
@@ -451,7 +489,7 @@
       <ul class="priv-list">
         <li><span class="priv-check">✓</span>従業員個人の会話内容を、会社のご担当者が閲覧することはありません。</li>
         <li><span class="priv-check">✓</span>会社へご提供するのは、個人が特定されない範囲の利用人数・利用回数などの集計情報のみです。</li>
-        <li><span class="priv-check">✓</span>会話の内容は、特殊な処理を施した状態で保存され、万が一の際にも他人が読み取ることはできません。</li>
+        <li><span class="priv-check">✓</span>会話の内容は、暗号化した状態で保存します。</li>
         <li><span class="priv-check">✓</span>招待リンク・確認コードには有効期限を設け、使用後は無効化されます。</li>
         <li><span class="priv-check">✓</span>従業員の同意なく、本サービスの利用を強制することはできません。</li>
       </ul>
@@ -459,7 +497,7 @@
   </div>
 </section>
 
-<section class="section section-tint" id="pricing" aria-labelledby="pricing-h">
+<section class="section" id="pricing" aria-labelledby="pricing-h">
   <div class="inner">
     <div class="head reveal">
       <span class="eyebrow">PRICING</span>
@@ -483,7 +521,7 @@
   </div>
 </section>
 
-<section class="section" id="faq" aria-labelledby="faq-h">
+<section class="section section-tint" id="faq" aria-labelledby="faq-h">
   <div class="inner">
     <div class="head reveal">
       <span class="eyebrow">FAQ</span>
@@ -509,6 +547,10 @@
       <div class="faq-item">
         <dt>会社に、従業員の相談内容は伝わりますか？</dt>
         <dd>伝わりません。会社へ提供するのは、利用人数や利用回数などの集計だけです。</dd>
+      </div>
+      <div class="faq-item">
+        <dt>個人情報の流出対策はしていますか？</dt>
+        <dd>はい。会話と申し込み情報を暗号化して保存し、従業員の氏名は登録不要です。詳しくは<a href="#security">安全対策</a>をご覧ください。</dd>
       </div>
       <div class="faq-item">
         <dt>深刻な相談があった場合はどうなりますか？</dt>
@@ -538,7 +580,7 @@
   </div>
 </section>
 
-<section class="section section-tint" id="contact" aria-labelledby="contact-h">
+<section class="section" id="contact" aria-labelledby="contact-h">
   <div class="inner">
     <div class="head reveal">
       <span class="eyebrow">CONTACT</span>
@@ -570,6 +612,7 @@
       <h4>Business</h4>
       <a href="#issues">課題</a>
       <a href="#features">できること</a>
+      <a href="#security">安全対策</a>
       <a href="#pricing">料金</a>
       <a href="#faq">よくあるご質問</a>
       <a href="#contact">お問い合わせ</a>
