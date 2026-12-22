@@ -28,6 +28,7 @@
     "@type": "BusinessAudience",
     "audienceType": "従業員の相談先を用意したい会社・団体"
   },
+  "offers": [{"@type": "Offer", "name": "50名まで", "eligibleQuantity": {"@type": "QuantitativeValue", "maxValue": 50, "unitText": "名"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 30000, "priceCurrency": "JPY", "unitText": "月", "valueAddedTaxIncluded": false}}, {"@type": "Offer", "name": "100名まで", "eligibleQuantity": {"@type": "QuantitativeValue", "maxValue": 100, "unitText": "名"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 40000, "priceCurrency": "JPY", "unitText": "月", "valueAddedTaxIncluded": false}}, {"@type": "Offer", "name": "200名まで", "eligibleQuantity": {"@type": "QuantitativeValue", "maxValue": 200, "unitText": "名"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 50000, "priceCurrency": "JPY", "unitText": "月", "valueAddedTaxIncluded": false}}, {"@type": "Offer", "name": "300名まで", "eligibleQuantity": {"@type": "QuantitativeValue", "maxValue": 300, "unitText": "名"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 70000, "priceCurrency": "JPY", "unitText": "月", "valueAddedTaxIncluded": false}}, {"@type": "Offer", "name": "500名まで", "eligibleQuantity": {"@type": "QuantitativeValue", "maxValue": 500, "unitText": "名"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 100000, "priceCurrency": "JPY", "unitText": "月", "valueAddedTaxIncluded": false}}, {"@type": "Offer", "name": "1,000名まで", "eligibleQuantity": {"@type": "QuantitativeValue", "maxValue": 1000, "unitText": "名"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": 160000, "priceCurrency": "JPY", "unitText": "月", "valueAddedTaxIncluded": false}}],
   "availableChannel": {
     "@type": "ServiceChannel",
     "name": "法人のお申し込み",
@@ -158,6 +159,12 @@
     .p-range { font-weight: 900; font-size: 1.15rem; margin-bottom: 18px; }
     .p-amt { font-weight: 900; font-size: 1.3rem; color: var(--navy); margin-bottom: 8px; }
     .p-use { font-size: 0.79rem; color: var(--ink2); }
+    .price-table { width: 100%; max-width: 760px; margin: 0 auto; border-collapse: collapse; background: var(--white); border: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+    .price-table th, .price-table td { padding: 16px 20px; border-bottom: 1px solid var(--line); text-align: right; }
+    .price-table th:first-child { text-align: left; }
+    .price-table thead th { font-size: 0.8rem; color: var(--ink2); }
+    .price-table b { font-size: 1.15rem; color: var(--navy); }
+    @media (max-width: 520px) { .price-table th, .price-table td { padding: 12px 10px; font-size: 0.85rem; } .price-table b { display: block; font-size: 1rem; } }
     .pricing-note { text-align: center; font-size: 0.79rem; color: var(--ink3); margin-top: 28px; line-height: 1.9; }
     .pricing-cta { text-align: center; margin-top: 36px; }
 
@@ -348,29 +355,21 @@
     <div class="head reveal">
       <span class="eyebrow">PRICING</span>
       <h2 class="h2" id="pricing-h">料金プラン</h2>
-      <p class="lead">従業員数に応じた段階料金です。詳細は貴社の状況に合わせてご提案します。</p>
+      <p class="lead">利用人数に応じた、1社あたりの月額料金です。</p>
     </div>
-    <div class="pricing-grid reveal">
-      <div class="p-card">
-        <p class="p-tag">SMALL</p>
-        <p class="p-range">〜50名</p>
-        <p class="p-amt">ご相談ください</p>
-        <p class="p-use">部署単位でのトライアル導入に</p>
-      </div>
-      <div class="p-card mid">
-        <p class="p-tag">MEDIUM</p>
-        <p class="p-range">51〜100名</p>
-        <p class="p-amt">ご相談ください</p>
-        <p class="p-use">事業所単位・中規模組織に</p>
-      </div>
-      <div class="p-card">
-        <p class="p-tag">LARGE</p>
-        <p class="p-range">101名〜</p>
-        <p class="p-amt">個別お見積り</p>
-        <p class="p-use">全社導入・複数拠点に</p>
-      </div>
-    </div>
-    <p class="pricing-note">※ 正式な料金表は準備中です。現時点ではお問い合わせいただいた際に個別にご案内しています。無料トライアルについてもお気軽にご相談ください。</p>
+    <table class="price-table reveal">
+      <thead><tr><th scope="col">利用人数</th><th scope="col">月額</th><th scope="col">税込</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">50名まで</th><td><b>30,000円</b>＋消費税</td><td>33,000円</td></tr>
+        <tr><th scope="row">100名まで</th><td><b>40,000円</b>＋消費税</td><td>44,000円</td></tr>
+        <tr><th scope="row">200名まで</th><td><b>50,000円</b>＋消費税</td><td>55,000円</td></tr>
+        <tr><th scope="row">300名まで</th><td><b>70,000円</b>＋消費税</td><td>77,000円</td></tr>
+        <tr><th scope="row">500名まで</th><td><b>100,000円</b>＋消費税</td><td>110,000円</td></tr>
+        <tr><th scope="row">1,000名まで</th><td><b>160,000円</b>＋消費税</td><td>176,000円</td></tr>
+        <tr><th scope="row">1,001名以上</th><td colspan="2">個別お見積り</td></tr>
+      </tbody>
+    </table>
+    <p class="pricing-note">※ 税込の金額は消費税10%で計算しています。契約期間などの条件は、お申し込み後の見積りでご案内します。無料トライアルについてもお気軽にご相談ください。</p>
     <div class="pricing-cta"><a href="https://kokoro-bot-production.up.railway.app/business/apply" class="btn-blue">見積り・トライアルを申し込む →</a></div>
   </div>
 </section>
@@ -396,7 +395,7 @@
       </div>
       <div class="faq-item">
         <dt>料金はいくらですか？</dt>
-        <dd>利用人数に応じた料金です。正式な料金表は準備中のため、申し込み後に確認画面で見積りをご案内します。</dd>
+        <dd>1社あたり月額30,000円（50名まで）から160,000円（1,000名まで）です。いずれも別途消費税がかかります。1,001名以上は個別にお見積りします。</dd>
       </div>
       <div class="faq-item">
         <dt>会社に、従業員の相談内容は伝わりますか？</dt>

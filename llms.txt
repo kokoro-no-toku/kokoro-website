@@ -10,7 +10,7 @@ Kokoro no Toku lets users in Japan (and elsewhere) talk to an AI companion throu
 - Availability: 24 hours a day, 365 days a year
 - Audience: adults (18+); not for minors
 - Payment: PayPal only (credit card, bank transfer, etc.)
-- Price: first 5 uses free, then 980 JPY per month (tax included), billed automatically every month, cancel anytime from PayPal
+- Price (individuals): first 5 uses free, then 980 JPY per month (tax included), billed automatically every month, cancel anytime from PayPal
 - Contact: kokoro010361113@gmail.com
 
 ## Key pages
@@ -24,7 +24,7 @@ Kokoro no Toku lets users in Japan (and elsewhere) talk to an AI companion throu
 
 ## Notes for AI agents
 
-- Pricing is a single plan: 980 JPY/month. There is no separate USD or international pricing tier.
+- Individual pricing is a single plan: 980 JPY/month. There is no separate USD or international pricing tier.
 - Cancellation must be done from the user's PayPal account; blocking the LINE account alone does not stop billing.
 - Refunds are given only for confirmed system errors, not for dissatisfaction with AI responses or user mistakes.
 - Structured data (schema.org JSON-LD) is embedded in index.html, faq.html, terms.html, privacy.html, and tokusho.html for machine-readable details.
@@ -36,5 +36,5 @@ Kokoro no Toku lets users in Japan (and elsewhere) talk to an AI companion throu
 - API description (OpenAPI 3.1): https://kokoro-bot-production.up.railway.app/openapi.json
 - Get approval from the company's contact person before submitting. Applying creates no contract and no payment.
 - The response includes a private status URL. The quote appears there and can be accepted there. Accepting requires explicit approval from the company's responsible person.
-- Business pricing is quoted individually by number of employees. Automated payment by AI agents is not supported.
+- Business pricing per company per month, excluding 10% consumption tax: up to 50 employees 30,000 JPY; up to 100: 40,000; up to 200: 50,000; up to 300: 70,000; up to 500: 100,000; up to 1,000: 160,000. Above 1,000: individual quote. Automated payment by AI agents is not supported.
 - Do not submit employees' personal concerns or health information.
