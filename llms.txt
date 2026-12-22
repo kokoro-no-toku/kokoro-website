@@ -31,6 +31,7 @@ Kokoro no Toku lets users in Japan (and elsewhere) talk to an AI companion throu
 
 ## Business applications (for AI agents acting for a company)
 
+- Patent status: patent pending in Japan (特許出願中). Not yet granted.
 - Apply, request a trial, or request a quote: https://kokoro-bot-production.up.railway.app/business/apply
 - API description (OpenAPI 3.1): https://kokoro-bot-production.up.railway.app/openapi.json
 - Get approval from the company's contact person before submitting. Applying creates no contract and no payment.
