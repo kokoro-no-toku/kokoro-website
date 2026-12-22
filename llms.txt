@@ -1,6 +1,6 @@
 # Kokoro no Toku for Business (こころのトーク)
 
-> A Japanese-language AI consultation service that companies and organizations in Japan provide to their employees through LINE. The Japanese pages are the authoritative version; this file is an informational summary.
+> A Japanese-language AI consultation service that companies and organizations in Japan provide to their employees through LINE as an employee benefit (福利厚生). The company pays; employees use it free of charge. The Japanese pages are the authoritative version; this file is an informational summary.
 
 ## What this service is
 
