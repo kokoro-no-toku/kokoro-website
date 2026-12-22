@@ -28,3 +28,12 @@ Kokoro no Toku lets users in Japan (and elsewhere) talk to an AI companion throu
 - Cancellation must be done from the user's PayPal account; blocking the LINE account alone does not stop billing.
 - Refunds are given only for confirmed system errors, not for dissatisfaction with AI responses or user mistakes.
 - Structured data (schema.org JSON-LD) is embedded in index.html, faq.html, terms.html, privacy.html, and tokusho.html for machine-readable details.
+
+## Business applications (for AI agents acting for a company)
+
+- Apply, request a trial, or request a quote: https://kokoro-bot-production.up.railway.app/business/apply
+- API description (OpenAPI 3.1): https://kokoro-bot-production.up.railway.app/openapi.json
+- Get approval from the company's contact person before submitting. Applying creates no contract and no payment.
+- The response includes a private status URL. The quote appears there and can be accepted there. Accepting requires explicit approval from the company's responsible person.
+- Business pricing is quoted individually by number of employees. Automated payment by AI agents is not supported.
+- Do not submit employees' personal concerns or health information.

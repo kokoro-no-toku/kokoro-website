@@ -8,6 +8,35 @@
   <link rel="canonical" href="https://kokoro-no-toku.github.io/kokoro-website/btob.html">
   <title>【法人・団体様向け】こころのトーク for Business | LINEで導入するAI相談窓口</title>
 
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "こころのトーク for Business",
+  "serviceType": "従業員向けAI相談サービス",
+  "url": "https://kokoro-no-toku.github.io/kokoro-website/btob.html",
+  "description": "従業員がLINEで使えるAI相談サービス。会社へ提供するのは利用人数や回数などの集計だけで、個々の会話の内容は提供しません。",
+  "provider": {
+    "@type": "Person",
+    "name": "遠藤多恵子"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "JP"
+  },
+  "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "従業員の相談先を用意したい会社・団体"
+  },
+  "availableChannel": {
+    "@type": "ServiceChannel",
+    "name": "法人のお申し込み",
+    "serviceUrl": "https://kokoro-bot-production.up.railway.app/business/apply",
+    "availableLanguage": "ja"
+  }
+}
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -131,10 +160,15 @@
     .pricing-note { text-align: center; font-size: 0.79rem; color: var(--ink3); margin-top: 28px; line-height: 1.9; }
     .pricing-cta { text-align: center; margin-top: 36px; }
 
-    .contact-box { max-width: 640px; margin: 0 auto; text-align: center; background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 52px 44px; }
+    .contact-box { max-width: 640px; margin: 0 auto; text-align: center; background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 52px 44px; }
     .contact-box p { font-size: 0.9rem; color: var(--ink2); line-height: 2; margin-bottom: 30px; }
     .contact-box .contact-mail { margin-top: -14px; }
     .contact-box .contact-mail a { color: var(--blue); font-weight: 700; }
+    .faq-list { max-width: 720px; margin: 0 auto; }
+    .faq-item { padding: 22px 0; border-bottom: 1px solid var(--line); }
+    .faq-item:first-child { border-top: 1px solid var(--line); }
+    .faq-item dt { font-weight: 700; margin-bottom: 6px; }
+    .faq-item dd { font-size: 0.9rem; color: var(--ink2); }
     .contact-btns { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; }
 
     footer { background: var(--bg2); border-top: 1px solid var(--line); padding: 64px 56px 0; }
@@ -174,7 +208,8 @@
     <li><a href="#issues">課題</a></li>
     <li><a href="#features">できること</a></li>
     <li><a href="#pricing">料金</a></li>
-    <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+    <li><a href="#contact">お問い合わせ</a></li>
+    <li><a href="https://kokoro-bot-production.up.railway.app/business/apply" class="nav-cta">申し込む</a></li>
   </ul>
 </nav>
 
@@ -190,7 +225,7 @@
         LINEひとつで始められる、従業員向けAI相談サービス。招待リンクを配るだけで導入でき、個々の会話内容は会社側に開示されません。
       </p>
       <div class="hero-btns anim anim-4">
-        <a href="#contact" class="btn-blue">お問い合わせ →</a>
+        <a href="https://kokoro-bot-production.up.railway.app/business/apply" class="btn-blue">画面で申し込む →</a>
         <a href="#pricing" class="btn-out">料金を見る</a>
       </div>
       <div class="hero-stats anim anim-5">
@@ -275,11 +310,11 @@
     <div class="head reveal">
       <span class="eyebrow">HOW IT WORKS</span>
       <h2 class="h2" id="flow-h">導入の流れ</h2>
-      <p class="lead">お問い合わせから、従業員の利用開始まで、最短で進めば数日です。</p>
+      <p class="lead">お申し込みから、見積りの確認と承諾まで、画面で進められます。</p>
     </div>
     <div class="flow-grid reveal">
-      <div class="flow-card"><div class="flow-num">1</div><h4>お問い合わせ</h4><p>貴社の規模・ご要望をお知らせください。</p></div>
-      <div class="flow-card"><div class="flow-num">2</div><h4>ご契約・プラン決定</h4><p>従業員数に応じたプランをご提案します。</p></div>
+      <div class="flow-card"><div class="flow-num">1</div><h4>画面でお申し込み</h4><p>送信するとすぐに、受付番号と貴社専用の確認画面を表示します。</p></div>
+      <div class="flow-card"><div class="flow-num">2</div><h4>見積りの確認・承諾</h4><p>確認画面で見積りをご覧いただき、そのまま承諾できます。</p></div>
       <div class="flow-card"><div class="flow-num">3</div><h4>招待リンクの発行</h4><p>貴社専用の招待リンクを発行します。</p></div>
       <div class="flow-card"><div class="flow-num">4</div><h4>従業員が利用開始</h4><p>LINE友だち追加と確認コードだけで開始。</p></div>
     </div>
@@ -333,25 +368,61 @@
       </div>
     </div>
     <p class="pricing-note">※ 正式な料金表は準備中です。現時点ではお問い合わせいただいた際に個別にご案内しています。無料トライアルについてもお気軽にご相談ください。</p>
-    <div class="pricing-cta"><a href="#contact" class="btn-blue">料金・トライアルについて問い合わせる →</a></div>
+    <div class="pricing-cta"><a href="https://kokoro-bot-production.up.railway.app/business/apply" class="btn-blue">見積り・トライアルを申し込む →</a></div>
   </div>
 </section>
 
-<section class="section" id="contact" aria-labelledby="contact-h">
+<section class="section" id="faq" aria-labelledby="faq-h">
+  <div class="inner">
+    <div class="head reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="h2" id="faq-h">よくあるご質問</h2>
+    </div>
+    <dl class="faq-list reveal">
+      <div class="faq-item">
+        <dt>AIエージェントから申し込めますか？</dt>
+        <dd>はい。会社の担当者の了承を得たAIエージェントは、申し込み画面またはAPIから申し込めます。見積りの承諾には、会社の責任者の確認が必要です。</dd>
+      </div>
+      <div class="faq-item">
+        <dt>申し込むと、すぐに料金がかかりますか？</dt>
+        <dd>いいえ。申し込みの時点では、契約も支払いも発生しません。確認画面に表示する見積りを承諾し、運営者が「契約成立」とした時点で契約が成立します。</dd>
+      </div>
+      <div class="faq-item">
+        <dt>料金はいくらですか？</dt>
+        <dd>利用人数に応じた料金です。正式な料金表は準備中のため、申し込み後に確認画面で見積りをご案内します。</dd>
+      </div>
+      <div class="faq-item">
+        <dt>会社に、従業員の相談内容は伝わりますか？</dt>
+        <dd>伝わりません。会社へ提供するのは、利用人数や利用回数などの集計だけです。</dd>
+      </div>
+      <div class="faq-item">
+        <dt>深刻な相談があった場合はどうなりますか？</dt>
+        <dd>死にたい気持ちなどを示す言葉を検知すると、相談窓口をご案内します。医療行為や緊急対応を行うサービスではありません。</dd>
+      </div>
+      <div class="faq-item">
+        <dt>日本語以外でも使えますか？</dt>
+        <dd>対応しているのは日本語だけです。</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<section class="section section-tint" id="contact" aria-labelledby="contact-h">
   <div class="inner">
     <div class="head reveal">
       <span class="eyebrow">CONTACT</span>
-      <h2 class="h2" id="contact-h">資料請求・お問い合わせ</h2>
+      <h2 class="h2" id="contact-h">お申し込み・お問い合わせ</h2>
     </div>
     <div class="contact-box reveal">
       <p>
-        導入のご相談、資料のご請求、無料トライアルについてなど、<br>
-        メールまたはX（Twitter）のDMからお気軽にお問い合わせください。<br>
-        貴社の状況に合わせて、担当よりご案内いたします。
+        導入、試用、見積りのお申し込みは画面から24時間受け付けています。<br>
+        担当者の代わりに、AIエージェントが申し込むこともできます。<br>
+        その他のご質問は、メールまたはX（Twitter）のDMへお寄せください。
       </p>
       <p class="contact-mail">メール：<a href="mailto:kokoro010361113@gmail.com">kokoro010361113@gmail.com</a></p>
       <div class="contact-btns">
-        <a href="mailto:kokoro010361113@gmail.com" class="btn-blue">メールでお問い合わせ →</a>
+        <a href="https://kokoro-bot-production.up.railway.app/business/apply" class="btn-blue">画面で申し込む →</a>
+        <a href="mailto:kokoro010361113@gmail.com" class="btn-out">メールでお問い合わせ →</a>
         <a href="https://x.com/kokoro_talk_jp" target="_blank" rel="noopener" class="btn-out">X（Twitter）のDMからお問い合わせ →</a>
       </div>
     </div>
