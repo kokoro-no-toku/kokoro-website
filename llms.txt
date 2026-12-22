@@ -6,7 +6,7 @@
 
 Employees talk to an AI through LINE about everyday stress, work, relationships, and family concerns, 24 hours a day. The company receives only aggregate figures such as the number of users and uses, never individual conversations. It is not medical, legal, or professional advice, and not an emergency service.
 
-- Data protection: conversations and application contact details are encrypted at rest; employees do not register names or email addresses; invitation codes expire after 7 days and work once. Conversation text is sent to an external AI provider to generate replies, without the LINE user ID.
+- Data protection: conversations are never written to a database; they are held only in temporary server memory and erased about 1 hour after the last message, after which the AI does not remember them; application contact details are encrypted at rest; employees do not register names or email addresses; invitation codes expire after 7 days and work once. Conversation text is sent to an external AI provider to generate replies, without the LINE user ID.
 - Audience: adults (18+), Japanese language only
 - New personal subscriptions are closed; the service is sold to companies and organizations
 - Contact: kokoro010361113@gmail.com

@@ -399,7 +399,7 @@
       <div class="feat-card">
         <svg class="feat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
         <h3>会話内容は会社に非開示</h3>
-        <p>従業員一人ひとりの会話は暗号化して保存され、会社側が閲覧することはできません。</p>
+        <p>会話はデータベースに保存しません。会社にも運営者にも、会話を見る画面や機能はありません。</p>
       </div>
       <div class="feat-card">
         <svg class="feat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20V10M12 20V4M20 20v-6"/></svg>
@@ -450,8 +450,8 @@
     </div>
     <div class="feat-grid reveal">
       <div class="feat-card">
-        <h3>会話を暗号化して保存</h3>
-        <p>相談の内容は、暗号化してから保存します。</p>
+        <h3>会話を保存しません</h3>
+        <p>会話はデータベースに残しません。話の流れを続けるため一時的なメモリーにだけ置き、最後のやり取りから約1時間で消去します。そのあとは、前に話したことをAIは覚えていません。</p>
       </div>
       <div class="feat-card">
         <h3>名前の登録は不要</h3>
@@ -459,7 +459,7 @@
       </div>
       <div class="feat-card">
         <h3>会社には集計だけ</h3>
-        <p>会社へ渡すのは利用人数や回数などの集計だけです。誰が何を話したかは渡しません。</p>
+        <p>会社へ渡すのは利用人数や回数などの集計だけです。会社にも運営者にも、会話を見る画面や機能はありません。</p>
       </div>
       <div class="feat-card">
         <h3>招待コードを保護</h3>
@@ -474,7 +474,7 @@
         <p>ご担当者の名前、連絡先、見積りも、暗号化して保存します。</p>
       </div>
     </div>
-    <p class="pricing-note">※ 返答を作るため、相談の内容を外部のAI提供会社に送信します。その際、LINEのIDは送りません。</p>
+    <p class="pricing-note">※ 返答を作るため、相談の内容を外部のAI提供会社に送信します。その際、LINEのIDは送りません。AI提供会社は、受け取った内容を原則30日以内に削除し、標準ではAIの学習に使いません（規約違反の調査などの例外があります）。従業員ご本人のLINEの画面には、会話が残ります。</p>
   </div>
 </section>
 
@@ -489,7 +489,7 @@
       <ul class="priv-list">
         <li><span class="priv-check">✓</span>従業員個人の会話内容を、会社のご担当者が閲覧することはありません。</li>
         <li><span class="priv-check">✓</span>会社へご提供するのは、個人が特定されない範囲の利用人数・利用回数などの集計情報のみです。</li>
-        <li><span class="priv-check">✓</span>会話の内容は、暗号化した状態で保存します。</li>
+        <li><span class="priv-check">✓</span>会話の内容は保存せず、最後のやり取りから約1時間で消去します。そのあとは、前に話したことをAIは覚えていません。</li>
         <li><span class="priv-check">✓</span>招待リンク・確認コードには有効期限を設け、使用後は無効化されます。</li>
         <li><span class="priv-check">✓</span>従業員の同意なく、本サービスの利用を強制することはできません。</li>
       </ul>
@@ -550,7 +550,11 @@
       </div>
       <div class="faq-item">
         <dt>個人情報の流出対策はしていますか？</dt>
-        <dd>はい。会話と申し込み情報を暗号化して保存し、従業員の氏名は登録不要です。詳しくは<a href="#security">安全対策</a>をご覧ください。</dd>
+        <dd>はい。会話はデータベースに保存せず、従業員の氏名は登録不要です。詳しくは<a href="#security">安全対策</a>をご覧ください。</dd>
+      </div>
+      <div class="faq-item">
+        <dt>AIは、前に話したことを覚えていますか？</dt>
+        <dd>話している間は覚えていますが、最後のやり取りから約1時間で会話を消去するため、そのあとは覚えていません。続きを相談するときは、もう一度お話しください。</dd>
       </div>
       <div class="faq-item">
         <dt>深刻な相談があった場合はどうなりますか？</dt>
