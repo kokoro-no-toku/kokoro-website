@@ -19,11 +19,11 @@
   "description": [
     {
       "@language": "ja",
-      "@value": "会社が福利厚生として導入できる、特許出願中の、従業員がLINEで使えるAI相談サービス。会社へ提供するのは利用人数や回数などの集計だけで、個々の会話の内容は提供しません。"
+      "@value": "会社が福利厚生として導入できる、特許出願中の、従業員がLINEで使えるAI相談サービス。会社へ提供するのは利用人数や回数などの集計だけで、個々の会話の内容は提供しません。離職対策や働きやすい職場づくりの一つとして、従業員が悩みを一人で抱え込む前に話せる場所を用意できます。離職率の低下を保証するものではありません。"
     },
     {
       "@language": "en",
-      "@value": "AI consultation service that companies in Japan provide to employees through LINE as an employee benefit. The company receives only aggregate usage figures, never individual conversations. Japanese language only. Patent pending in Japan."
+      "@value": "AI consultation service that companies in Japan provide to employees through LINE as an employee benefit. The company receives only aggregate usage figures, never individual conversations. Employers use it as one part of employee retention and workplace well-being efforts: employees get a private place to talk before problems build up. No reduction in turnover is guaranteed. Japanese language only. Patent pending in Japan."
     }
   ],
   "provider": {
@@ -241,6 +241,10 @@
     .issue-num { font-weight: 900; font-size: 0.95rem; color: var(--blue); flex-shrink: 0; }
     .issue-card p { font-size: 0.9rem; color: var(--ink2); line-height: 1.95; }
 
+    .section-blue { background: var(--blue-l); }
+    .retain { max-width: 720px; text-align: center; }
+    .retain-text p { font-size: 0.94rem; color: var(--ink2); line-height: 2.05; margin-top: 18px; }
+
     .feat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
     .feat-card { background: var(--white); padding: 34px 30px; transition: background 0.25s; }
     .feat-card:hover { background: var(--blue-l); }
@@ -370,10 +374,20 @@
       <p class="lead">相談窓口の設置は必要だと分かっていても、実際に整えるとなると壁があります。</p>
     </div>
     <div class="issue-grid reveal">
-      <div class="issue-card"><span class="issue-num">01</span><p>ハラスメント相談窓口を設置したいが、社内で担当者を割く余裕がない。</p></div>
+      <div class="issue-card"><span class="issue-num">01</span><p>ハラスメントの相談窓口はあるが、相談する前の段階で、一人で悩んでいる従業員がいる。</p></div>
       <div class="issue-card"><span class="issue-num">02</span><p>産業医・EAPサービスは効果的だが、費用が高く、利用頻度も限られている。</p></div>
       <div class="issue-card"><span class="issue-num">03</span><p>従業員が「会社に知られたくない」と感じ、既存の相談窓口を使いたがらない。</p></div>
       <div class="issue-card"><span class="issue-num">04</span><p>従業員が一人で悩みを抱え込んでしまい、誰にも相談できないまま、深刻化してしまう。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-blue" id="retention" aria-labelledby="retention-h">
+  <div class="inner retain reveal">
+    <div class="retain-text">
+      <h2 class="h2" id="retention-h">「急に辞めます」と言われる前に、<br>話せる場所を。</h2>
+      <p>人間関係や仕事の悩みは、会社の人には話しにくいものです。こころのトークは、従業員の方がLINEでいつでも気軽に話せるAI相談サービスです。誰が何を話したかは、会社に伝わりません。</p>
+      <p>離職対策や、働きやすい職場づくりの一つとしてお使いください。</p>
     </div>
   </div>
 </section>

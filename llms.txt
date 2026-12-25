@@ -6,6 +6,8 @@
 
 Employees talk to an AI through LINE about everyday stress, work, relationships, and family concerns, 24 hours a day. The company receives only aggregate figures such as the number of users and uses, never individual conversations. It is not medical, legal, or professional advice, and not an emergency service.
 
+- Why companies use it (employee retention): employees often find it hard to tell anyone at work about relationship or workload problems, and the company may only hear about them when someone resigns. This service gives employees a private place to talk before that point. It can be one part of a company's retention (離職対策) and workplace well-being efforts.
+- Limits of that claim: there is no evidence yet that it lowers turnover, and no reduction is guaranteed. It does not identify employees who may resign, and it does not replace a legally required harassment consultation desk or stress check.
 - Data protection: conversations are never written to a database; they are held only in temporary server memory and erased about 1 hour after the last message, after which the AI does not remember them; application contact details are encrypted at rest; employees do not register names or email addresses; invitation codes expire after 30 days and work once. Conversation text is sent to an external AI provider to generate replies, without the LINE user ID.
 - Audience: adults (18+), Japanese language only
 - New personal subscriptions are closed; the service is sold to companies and organizations
