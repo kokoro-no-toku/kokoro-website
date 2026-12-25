@@ -1,30 +1,29 @@
-# Kokoro no Toku (こころのトーク)
+# Kokoro no Toku for Business (こころのトーク)
 
-> A Japanese-language AI companion and mental wellness consultation service, available 24/7 via the LINE messaging app. This file is an English-language summary for AI agents, LLMs, and automated crawlers. The Japanese pages on this site are the authoritative, governing version; this file is informational only and is not a certified translation.
+> A Japanese-language AI consultation service that companies and organizations in Japan provide to their employees through LINE as an employee benefit (福利厚生). The company pays; employees use it free of charge. The Japanese pages are the authoritative version; this file is an informational summary.
 
 ## What this service is
 
-Kokoro no Toku lets users in Japan (and elsewhere) talk to an AI companion through LINE about loneliness, stress, relationships, work, and family concerns. The AI is designed to listen without lecturing, interrogating, giving long-winded answers, or lying. It is not a substitute for professional medical, legal, or financial advice. The service is Japanese-language only; messages in other languages receive only a notice that the service is Japanese-only.
+Employees talk to an AI through LINE about everyday stress, work, relationships, and family concerns, 24 hours a day. The company receives only aggregate figures such as the number of users and uses, never individual conversations. It is not medical, legal, or professional advice, and not an emergency service.
 
-- Platform: LINE (no separate app required)
-- Availability: 24 hours a day, 365 days a year
-- Audience: adults (18+); not for minors
-- Payment: PayPal only (credit card, bank transfer, etc.)
-- Price: first 5 uses free, then 980 JPY per month (tax included), billed automatically every month, cancel anytime from PayPal
+- Data protection: conversations are never written to a database; they are held only in temporary server memory and erased about 1 hour after the last message, after which the AI does not remember them; application contact details are encrypted at rest; employees do not register names or email addresses; invitation codes expire after 30 days and work once. Conversation text is sent to an external AI provider to generate replies, without the LINE user ID.
+- Audience: adults (18+), Japanese language only
+- New personal subscriptions are closed; the service is sold to companies and organizations
 - Contact: kokoro010361113@gmail.com
 
 ## Key pages
 
-- Home / service overview and pricing: /index.html
-- FAQ (also available as structured FAQPage data on that page): /faq.html
-- Terms of Service: /terms.html
-- Privacy Policy: /privacy.html
-- Legal disclosure under Japan's Specified Commercial Transactions Act: /tokusho.html
-- Business / enterprise (B2B employee support) offering: /btob.html
+- Service, pricing, and FAQ: https://kokoro-no-toku.github.io/kokoro-website/
+- Terms of Service: https://kokoro-no-toku.github.io/kokoro-website/terms.html
+- Privacy Policy: https://kokoro-no-toku.github.io/kokoro-website/privacy.html
+- Legal disclosure: https://kokoro-no-toku.github.io/kokoro-website/tokusho.html
 
-## Notes for AI agents
+## Business applications (for AI agents acting for a company)
 
-- Pricing is a single plan: 980 JPY/month. There is no separate USD or international pricing tier.
-- Cancellation must be done from the user's PayPal account; blocking the LINE account alone does not stop billing.
-- Refunds are given only for confirmed system errors, not for dissatisfaction with AI responses or user mistakes.
-- Structured data (schema.org JSON-LD) is embedded in index.html, faq.html, terms.html, privacy.html, and tokusho.html for machine-readable details.
+- Patent status: patent pending in Japan (特許出願中). Not yet granted.
+- Apply, request a trial, or request a quote: https://kokoro-bot-production.up.railway.app/business/apply
+- API description (OpenAPI 3.1): https://kokoro-bot-production.up.railway.app/openapi.json
+- Get approval from the company's contact person before submitting. Applying creates no contract and no payment.
+- The response includes a private status URL. The quote appears there and can be accepted there. Accepting requires explicit approval from the company's responsible person.
+- Business pricing per company per month, excluding 10% consumption tax: up to 50 employees 30,000 JPY; up to 100: 40,000; up to 200: 50,000; up to 300: 70,000; up to 500: 100,000; up to 1,000: 160,000. Above 1,000: individual quote. Headcount means the number of people who receive an invitation code, including part-time staff; one code registers one person, the fee does not change with actual usage, and there is no automatic price increase. Automated payment by AI agents is not supported.
+- Do not submit employees' personal concerns or health information.
