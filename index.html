@@ -19,11 +19,11 @@
   "description": [
     {
       "@language": "ja",
-      "@value": "会社が福利厚生として導入できる、特許出願中の、従業員がLINEで使えるAI相談サービス。会社へ提供するのは利用人数や回数などの集計だけで、個々の会話の内容は提供しません。"
+      "@value": "会社が福利厚生として導入できる、特許出願中の、従業員がLINEで使えるAI相談サービス。会社へ提供するのは利用人数や回数などの集計だけで、個々の会話の内容は提供しません。離職対策や働きやすい職場づくりの一つとして、従業員が悩みを一人で抱え込む前に話せる場所を用意できます。離職率の低下を保証するものではありません。"
     },
     {
       "@language": "en",
-      "@value": "AI consultation service that companies in Japan provide to employees through LINE as an employee benefit. The company receives only aggregate usage figures, never individual conversations. Japanese language only. Patent pending in Japan."
+      "@value": "AI consultation service that companies in Japan provide to employees through LINE as an employee benefit. The company receives only aggregate usage figures, never individual conversations. Employers use it as one part of employee retention and workplace well-being efforts: employees get a private place to talk before problems build up. No reduction in turnover is guaranteed. Japanese language only. Patent pending in Japan."
     }
   ],
   "provider": {
@@ -241,6 +241,16 @@
     .issue-num { font-weight: 900; font-size: 0.95rem; color: var(--blue); flex-shrink: 0; }
     .issue-card p { font-size: 0.9rem; color: var(--ink2); line-height: 1.95; }
 
+    .section-blue { background: var(--blue-l); }
+    .retain { display: grid; grid-template-columns: 1.5fr 1fr; gap: 56px; align-items: center; }
+    .retain .h2 { text-align: left; }
+    .retain-text p { font-size: 0.94rem; color: var(--ink2); line-height: 2.05; margin-top: 18px; }
+    .retain-stat { background: var(--white); border-radius: 12px; padding: 34px 30px; margin: 0; }
+    .retain-stat b { display: block; font-weight: 900; font-size: 2.9rem; line-height: 1.2; color: var(--navy); }
+    .retain-stat span { display: block; font-size: 0.88rem; color: var(--ink); line-height: 1.9; margin-top: 10px; }
+    .retain-stat figcaption { font-size: 0.76rem; color: var(--ink2); line-height: 1.8; margin-top: 14px; }
+    .retain-stat a { color: inherit; }
+
     .feat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
     .feat-card { background: var(--white); padding: 34px 30px; transition: background 0.25s; }
     .feat-card:hover { background: var(--blue-l); }
@@ -306,6 +316,7 @@
       .hero-btns, .hero-stats { justify-content: center; }
       .hero-photo-wrap { max-width: 420px; margin: 0 auto; }
       .issue-grid, .feat-grid, .pricing-grid { grid-template-columns: 1fr; }
+      .retain { grid-template-columns: 1fr; gap: 32px; }
       .flow-grid { grid-template-columns: 1fr 1fr; gap: 28px; }
       .flow-card::after { display: none; }
     }
@@ -375,6 +386,21 @@
       <div class="issue-card"><span class="issue-num">03</span><p>従業員が「会社に知られたくない」と感じ、既存の相談窓口を使いたがらない。</p></div>
       <div class="issue-card"><span class="issue-num">04</span><p>従業員が一人で悩みを抱え込んでしまい、誰にも相談できないまま、深刻化してしまう。</p></div>
     </div>
+  </div>
+</section>
+
+<section class="section section-blue" id="retention" aria-labelledby="retention-h">
+  <div class="inner retain reveal">
+    <div class="retain-text">
+      <h2 class="h2" id="retention-h">「急に辞めます」と言われる前に、<br>話せる場所を。</h2>
+      <p>人間関係や仕事の悩みは、会社の人には話しにくいものです。こころのトークは、従業員の方がLINEでいつでも気軽に話せるAI相談サービスです。誰が何を話したかは、会社に伝わりません。</p>
+      <p>離職対策や、働きやすい職場づくりの一つとしてお使いください。</p>
+    </div>
+    <figure class="retain-stat">
+      <b>13.5%</b>
+      <span>過去1年間に、心の不調で1か月以上休んだ人や、辞めた人がいた事業所の割合</span>
+      <figcaption>出典：厚生労働省 2025年「労働安全衛生調査（実態調査）」（<a href="https://www.jil.go.jp/kokunai/blt/backnumber/2026/10/kokunai_06.html">労働政策研究・研修機構の紹介ページ</a>）。本サービスの効果を示す数字ではありません。</figcaption>
+    </figure>
   </div>
 </section>
 
